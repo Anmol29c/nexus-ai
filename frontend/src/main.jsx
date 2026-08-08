@@ -14,7 +14,7 @@ function App() {
     setResult("");
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/api/analyze", {
+      const res = await fetch("https://nexus-ai-api-zj4r.onrender.com/api/analyze", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

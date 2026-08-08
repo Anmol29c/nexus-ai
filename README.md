@@ -110,6 +110,116 @@ nexus-ai/
 ├── .gitignore
 └── README.md
 ```
+## 🌐 Live Demo
+
+🚀 **NEXUS AI is live and publicly accessible.**
+
+**Live Application:**
+https://nexus-ai-zeta-ten.vercel.app/
+
+**Backend API:**
+https://nexus-ai-api-zj4r.onrender.com/
+
+You can access the application from any modern browser on desktop or mobile.
+
+---
+
+## ☁️ Deployment
+
+NEXUS AI is deployed using a cloud-based production architecture:
+
+```text
+                    ┌─────────────────────┐
+                    │      User           │
+                    │  Desktop / Mobile   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │       Vercel        │
+                    │   React Frontend    │
+                    └──────────┬──────────┘
+                               │
+                         REST API
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │       Render        │
+                    │   FastAPI Backend   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │    Google Gemini    │
+                    │     AI Engine       │
+                    └─────────────────────┘
+```
+
+### Production Stack
+
+| Layer            | Technology        |
+| ---------------- | ----------------- |
+| Frontend Hosting | Vercel            |
+| Backend Hosting  | Render            |
+| Frontend         | React + Vite      |
+| Backend          | FastAPI + Uvicorn |
+| AI Engine        | Google Gemini     |
+| Source Control   | GitHub            |
+
+---
+
+## 📡 Production API
+
+The frontend communicates with the production FastAPI backend through a REST API.
+
+```text
+POST /api/analyze
+```
+
+The backend securely handles the Gemini API request and returns the generated intelligence report to the frontend.
+
+---
+
+## 🔒 Security
+
+Sensitive credentials are **not stored in the frontend or GitHub repository**.
+
+The Gemini API key is configured as a server-side environment variable on the backend deployment.
+
+```text
+GEMINI_API_KEY
+```
+
+The `.env` file is excluded from Git using `.gitignore`.
+
+---
+
+## 📱 Accessibility
+
+NEXUS AI can be accessed from:
+
+* 💻 Desktop browsers
+* 💻 Laptops
+* 📱 Android devices
+* 📱 iPhones
+* 🌐 Modern mobile browsers
+
+No local installation is required to use the deployed application.
+
+---
+
+## 🚀 Current Status
+
+**Production Status: LIVE 🟢**
+
+```text
+Frontend       → LIVE ✅
+Backend        → LIVE ✅
+Gemini AI      → CONNECTED ✅
+REST API       → WORKING ✅
+GitHub         → CONNECTED ✅
+Cloud Deploy   → COMPLETE ✅
+```
 
 ---
 

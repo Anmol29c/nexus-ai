@@ -117,8 +117,6 @@ nexus-ai/
 **Live Application:**
 https://nexus-ai-zeta-ten.vercel.app/
 
-**Backend API:**
-https://nexus-ai-api-zj4r.onrender.com/
 
 You can access the application from any modern browser on desktop or mobile.
 

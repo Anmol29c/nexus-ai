@@ -16,21 +16,37 @@ from .auth import (
 from .database import get_db
 from .models import Report, User
 
+
 load_dotenv()
+
 
 app = FastAPI(
     title="NEXUS AI",
     version="2.0.0",
 )
 
+
+# =========================
+# CORS
+# =========================
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "https://nexus-ai-zeta-ten.vercel.app",
+        "https://nexus-c7ddr8pzs-anmol-chaturvedi-s-projects1.vercel.app",
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
+
+# =========================
+# REQUEST MODELS
+# =========================
 
 class AnalyzeRequest(BaseModel):
     prompt: str
@@ -45,6 +61,10 @@ class SaveReportRequest(BaseModel):
     prompt: str
     result: str
 
+
+# =========================
+# BASIC ROUTES
+# =========================
 
 @app.get("/")
 def root():
@@ -63,6 +83,10 @@ def health():
         "version": "2.0.0",
     }
 
+
+# =========================
+# AUTH - SIGNUP
+# =========================
 
 @app.post("/api/auth/signup")
 def signup(
@@ -111,6 +135,10 @@ def signup(
     }
 
 
+# =========================
+# AUTH - LOGIN
+# =========================
+
 @app.post("/api/auth/login")
 def login(
     data: AuthRequest,
@@ -145,6 +173,10 @@ def login(
         },
     }
 
+
+# =========================
+# AI ANALYSIS
+# =========================
 
 @app.post("/api/analyze")
 def analyze(data: AnalyzeRequest):
@@ -202,6 +234,10 @@ Use Markdown.
         }
 
 
+# =========================
+# SAVE REPORT
+# =========================
+
 @app.post("/api/reports")
 def save_report(
     data: SaveReportRequest,
@@ -230,6 +266,10 @@ def save_report(
     }
 
 
+# =========================
+# GET REPORTS
+# =========================
+
 @app.get("/api/reports")
 def get_reports(
     db: Session = Depends(get_db),
@@ -256,6 +296,10 @@ def get_reports(
         ],
     }
 
+
+# =========================
+# DELETE REPORT
+# =========================
 
 @app.delete("/api/reports/{report_id}")
 def delete_report(

@@ -14,3 +14,13 @@
 .recent-discoveries button b{font-size:10px;font-weight:600}
 .recent-discoveries button small{font-size:8px;color:#9e90a9;margin-top:4px}
 .recent-discoveries button>svg{flex-shrink:0;color:#c9a7ed}
+
+
+/* Discover directory search */
+.module-search{display:flex;align-items:center;gap:11px;margin:-2px 0 14px;padding:0 13px;height:43px;border:1px solid #403449;border-radius:8px;background:linear-gradient(110deg,#1b1623,#15111b);color:#b99bd4;transition:border-color .2s,box-shadow .2s}
+.module-search:focus-within{border-color:#a984ce;box-shadow:0 0 0 3px #a984ce20}
+.module-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#f4edf8;font:11px 'DM Sans'}
+.module-search input::placeholder{color:#887b92}
+.module-search button{border:1px solid #554263;border-radius:5px;padding:5px 9px;background:#2a2034;color:#d9c3ec;font-size:9px}
+.no-worlds{padding:25px;text-align:center;border:1px dashed #59466a;border-radius:9px;color:#b8a9c4;font-size:11px;background:#17131d}
+@media(max-width:700px){.module-search{height:42px;margin-bottom:11px}.module-search input{font-size:10px}}

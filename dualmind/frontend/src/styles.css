@@ -207,3 +207,34 @@ body{background:#070910}
 .suggest-panel button{margin-top:8px}
 .footer{padding:14px 16px 22px}
 }
+
+
+/* AUTH-FIRST FLOW — responsive web + mobile */
+.auth-gate{min-height:100svh;min-height:100dvh;overflow-x:hidden;overflow-y:auto;display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,110px);padding:clamp(22px,5vw,64px)}
+.gate-card{width:min(100%,510px);max-height:none;margin:auto;position:relative;z-index:2}
+.gate-side-copy{max-width:340px;position:relative;z-index:1}
+.auth-form{width:100%}
+.auth-form input,.auth-form button{width:100%;min-height:48px}
+.auth-tabs{width:100%}
+.auth-tabs button{flex:1;min-width:0}
+.gate-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+@media(max-width:760px){
+ .auth-gate{min-height:100svh;align-items:flex-start;justify-content:center;padding:22px 14px 30px}
+ .gate-side-copy{display:none}
+ .gate-card{width:min(100%,480px);padding:clamp(20px,6vw,30px);border-radius:20px;margin:auto}
+ .gate-card h1{font-size:clamp(42px,12vw,56px);line-height:.98;letter-spacing:-.055em}
+ .gate-card>p{font-size:13px;line-height:1.7}
+ .gate-brand{margin-bottom:24px}
+ .gate-preview span{min-height:42px;display:flex;align-items:center;gap:8px;font-size:11px}
+ .auth-tabs{margin-top:20px}
+ .auth-form{gap:10px}
+ .auth-form input{font-size:16px;min-height:49px}
+ .auth-form .primary-cta{min-height:50px}
+ .gate-foot{display:block;line-height:1.6;text-align:center}
+}
+@media(max-width:360px){
+ .gate-card{padding:18px 15px}
+ .gate-card h1{font-size:40px}
+ .gate-preview{gap:6px}
+ .gate-preview span{font-size:10px;padding:9px}
+}

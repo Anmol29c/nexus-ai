@@ -660,3 +660,79 @@ button,textarea,input,select{font-family:'Manrope',sans-serif}
  .module-hero{grid-template-columns:1fr;gap:14px}
  .module-hero-image{height:125px}
 }
+
+
+/* SYNVORA — MIDNIGHT DARK THEME */
+:root{color-scheme:dark;--paper:#080c16;--surface:#101827;--ink:#edf2ff;--muted:#9aa8c2;--line:#24324a;--accent:#7897ff;--acid:#7897ff;background:#080c16;color:#edf2ff}
+html,body{background:#080c16!important;color:#edf2ff}
+.app-shell,.main-area{background:#080c16!important;color:#edf2ff}
+.sidebar{background:#0b1220!important;border-color:#202d43!important;color:#eaf0ff}
+.brand{color:#f4f7ff}.brand-icon{background:linear-gradient(145deg,#4169e1,#203a8e);border-color:#718dff;box-shadow:0 8px 26px #3159d944}
+.brand small,.side-caption,.side-label{color:#8292b2}
+.create-btn{background:#14213a;border-color:#344b77;color:#eaf0ff}
+.nav-link{color:#aebbd3}.nav-link svg{color:#8298c4}
+.nav-link:hover,.nav-link.active{background:#192947;color:#fff}.nav-link.active{box-shadow:inset 3px 0 #89a3ff}
+.nav-link.active svg{color:#a9bcff}
+.sidebar-bottom{border-color:#26344d}.sidebar-bottom b{color:#f1f5ff}.sidebar-bottom small{color:#94a3bd}
+.free-badge{background:#1b2b4b;color:#b9caff}
+.topbar{background:#0c1423ed!important;border-color:#22314a!important}
+.crumb{color:#8493ae}.crumb b{color:#e6edff}.topbar-subtitle{color:#8797b3}
+.profile-btn{background:#14213a;border-color:#30466d;color:#dce6ff}
+.page-content{color:#eaf0ff}.footer{border-color:#22314a;color:#7f8da8}
+.syn-command-hero{background:radial-gradient(ellipse at 88% 8%,#527cff25,transparent 38%),linear-gradient(125deg,#111c30,#0b1220 70%,#101a2b)!important;border-color:#2a3c5c;box-shadow:0 18px 60px #0005}
+.syn-command-hero:after{border-color:#7897ff20;box-shadow:0 0 0 55px #7897ff0a,0 0 0 110px #7897ff06}
+.syn-hero-title h1{color:#f1f5ff}.syn-hero-title h1 em,.syn-section-head h2 em{color:#91aaff}
+.syn-hero-title p{color:#a5b2ca}.syn-index,.syn-hero-foot{color:#8797b2}.syn-hero-foot span:first-child{color:#c1cce0}
+.syn-command{background:#0a1220;border-color:#304363;box-shadow:0 20px 55px #0006}
+.syn-command textarea{color:#f0f4ff}.syn-command textarea::placeholder{color:#74839f}
+.syn-command-bottom{border-color:#263752}.syn-command-bottom>span{color:#8493ad}
+.syn-command-bottom button,.ask-footer button,.primary-cta{background:linear-gradient(110deg,#7897ff,#5478ed)!important;color:#fff!important;box-shadow:0 8px 24px #5478ed35}
+.syn-command-bottom button:hover,.ask-footer button:hover,.primary-cta:hover{background:#4568db!important}
+.syn-section-head h2,.section-title h2,.quick-explore h2{color:#edf2ff}
+.syn-section-head>span,.kicker,.section-hint{color:#8493ad}
+.syn-intent-grid>button,.syn-prompt-bank,.syn-recent{background:linear-gradient(145deg,#111c2d,#0d1625)!important;border-color:#263751!important;color:#edf2ff;box-shadow:0 10px 32px #0003}
+.syn-intent-grid>button:hover{background:#17243a!important;border-color:#6684d9!important;box-shadow:0 16px 38px #0005}
+.syn-intent-grid b,.syn-prompt-bank h2,.syn-recent .syn-section-head h2{color:#f0f4ff}
+.syn-intent-grid small,.syn-empty p{color:#9aa9c2}
+.syn-intent-no,.syn-empty span{color:#8394b2}
+.syn-prompt-bank>button,.syn-history-item{border-color:#26364f;color:#c6d2e8}
+.syn-prompt-bank>button:hover,.syn-history-item:hover{color:#9db3ff}
+.syn-recent .syn-section-head>button{background:#17243a;border-color:#344b70;color:#b8c9ff}
+.syn-empty{border-color:#26364f}
+.syn-world-list{border-color:#293a55}
+.syn-world-list>button{border-color:#26364f;color:#e4ebfa}
+.syn-world-list>button:hover{background:#111d30}
+.syn-world-list>button small{color:#93a2bc}
+.section-title h2,.module-hero h1,.news-page>h1{color:#edf2ff}
+.module-hero{border-color:#293a55}.module-hero h1 em{color:#91aaff}.module-hero-copy p{color:#a0aec6}
+.module-hero-image{border-color:#344867}
+.ask-panel,.suggest-panel,.response-card,.loading-card{background:linear-gradient(145deg,#111c2d,#0c1524)!important;border-color:#2a3b56!important;color:#edf2ff;box-shadow:0 12px 36px #0004}
+.panel-top{color:#9bb1ff}.panel-top span:last-child,.ask-footer>span{color:#8797b1}
+.ask-panel textarea{color:#edf2ff}.ask-panel textarea::placeholder{color:#74839e}
+.ask-footer,.response-top{border-color:#293a54}
+.suggest-panel h3,.response-top h2,.formatted-answer h3{color:#edf2ff}
+.suggest-panel button,.quick-list button,.copy-btn{background:#17243a;border-color:#304563;color:#c4d1e8}
+.suggest-panel button:hover,.quick-list button:hover{background:#1d2e4d;border-color:#6885d8;color:#fff}
+.response-spark{background:#1c2c4b;border-color:#3b568a;color:#a9bcff}
+.formatted-answer{color:#c6d1e5}.formatted-answer h3:first-child{color:#a9bcff}.formatted-answer strong{color:#fff;background:linear-gradient(transparent 60%,#7897ff30 60%)}
+.answer-bullet>span:first-child{background:#91aaff}
+.followups{background:#0d1727;border-color:#293a54}.followups h3{color:#e6edff}
+.followup-chips button{background:#17243a;border-color:#344969;color:#c9d6f2}
+.followup-chips button:hover{background:#213455}
+.auth-gate{background:radial-gradient(ellipse at 82% 12%,#527cff22,transparent 38%),#080c16!important;color:#edf2ff}
+.gate-card,.profile-modal{background:linear-gradient(145deg,#142039,#0d1626)!important;border-color:#304565!important;color:#edf2ff;box-shadow:0 25px 90px #0009}
+.gate-brand,.gate-card h1,.profile-modal h2{color:#f2f5ff}
+.gate-brand small,.gate-card p,.gate-foot,.profile-modal p{color:#a0aec6}
+.gate-card h1 em{color:#91aaff}
+.auth-tabs{background:#0b1423;border-color:#2c3d59}
+.auth-tabs button{color:#9baac4}.auth-tabs button.selected{background:#1b2c4a;color:#b9caff;box-shadow:0 2px 10px #0004}
+.auth-form input{background:#0b1423;border-color:#30415e;color:#edf2ff}
+.auth-form input::placeholder{color:#7888a4}.auth-form input:focus{border-color:#829cff;box-shadow:0 0 0 2px #7897ff25}
+.guest-link{color:#a9bcff}.auth-notice{background:#17243a;border-color:#344966;color:#c7d3e9}
+.account-stats span,.language-zone{background:#111d30;border-color:#2b3d59}.account-stats b{color:#a9bcff}
+.news-feature,.news-card,.news-sources,.quick-explore{background:#111c2d!important;border-color:#293b56!important;color:#edf2ff}
+.news-feature p,.news-intro{color:#a1afc7}.news-card h3{color:#eaf0ff}
+.news-sources a{border-color:#354966;color:#cbd7ec}
+.error-card{background:#321d29;border-color:#784356;color:#ffcbd6}.error-card p{color:#e0aebb}
+.loading-orb{background:#1d2c49;color:#a9bcff}
+@media(max-width:760px){.topbar{background:#0c1423ed!important}.syn-command-hero{background:radial-gradient(ellipse at 88% 8%,#527cff25,transparent 38%),linear-gradient(125deg,#111c30,#0b1220 70%)!important}}

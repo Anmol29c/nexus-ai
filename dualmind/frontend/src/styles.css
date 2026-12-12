@@ -123,3 +123,87 @@ body{background:#070910}
 .kicker,.eyebrow,.news-tag{color:#c5b3ff}
 @media(max-width:700px){.sidebar{background:rgba(12,15,25,.94)}.welcome-hero,.quick-explore,.tool-card,.dashboard-panel{backdrop-filter:blur(14px)}}
 @media(prefers-reduced-transparency:reduce){.sidebar,.topbar,.welcome-hero,.quick-explore,.ask-panel,.suggest-panel,.response-card,.language-zone,.dashboard-panel,.roadmap-step,.tool-card,.news-feature,.news-card,.scroll-feature,.gate-card,.profile-modal,.module-card{backdrop-filter:none;-webkit-backdrop-filter:none;background:#151927}}
+
+
+/* SYNVORA 2027 — workspace UX / navigation redesign */
+.app-shell{background:radial-gradient(ellipse at 78% 0%,rgba(91,69,145,.24),transparent 33%),radial-gradient(ellipse at 0% 88%,rgba(36,90,112,.16),transparent 30%),#080b13}
+.sidebar{width:286px;padding:27px 18px 18px;background:rgba(9,13,23,.82);border-right:1px solid rgba(190,195,255,.12);gap:2px}
+.brand{padding:0 9px 27px;font-size:23px;letter-spacing:1.8px}
+.brand small{font-size:8px;letter-spacing:2px}
+.side-caption{font:9px 'DM Mono';letter-spacing:2px;color:#8f9ab2;padding:0 10px 12px}
+.create-btn{height:49px;border-radius:12px;justify-content:flex-start;padding:0 14px;background:linear-gradient(110deg,rgba(146,117,218,.25),rgba(95,139,190,.13));border:1px solid rgba(192,176,255,.26);box-shadow:0 9px 28px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.08)}
+.create-btn span{font-size:8px;letter-spacing:1px;padding:5px 7px;border-radius:5px;background:rgba(255,255,255,.07);color:#c5b7e7}
+.side-label{margin:25px 10px 8px;font-size:9px;letter-spacing:1.8px;color:#77839c}
+.nav-link{min-height:42px;padding:9px 11px;border-radius:10px;font-size:12px;color:#aeb8ca;gap:11px;transition:background .18s,color .18s,transform .18s}
+.nav-link svg{width:16px;height:16px;color:#9ba8c1}
+.nav-link:hover{transform:translateX(2px);background:rgba(147,160,207,.09);color:#f4f2ff}
+.nav-link.active{background:linear-gradient(100deg,rgba(145,116,211,.22),rgba(89,126,173,.11));border:1px solid rgba(188,171,255,.17);box-shadow:inset 3px 0 #b8a0ff;color:#fff}
+.nav-link.active svg{color:#cbb8ff}
+.nav-meta{margin-left:auto;font:8px 'DM Mono';color:#7886a0}
+.sidebar-bottom{margin-top:auto;padding:15px 7px 4px;border-top:1px solid rgba(190,195,255,.12);gap:9px}
+.sidebar-bottom b{font-size:10px;letter-spacing:.6px}.sidebar-bottom small{font-size:9px}
+.sidebar-settings{width:28px;height:28px;display:grid;place-items:center;border:1px solid rgba(190,195,255,.14);border-radius:8px;background:rgba(255,255,255,.04);color:#aeb8ca}
+.sidebar-settings:hover{background:rgba(170,145,230,.16);color:#fff}
+.free-badge{margin-left:0}
+.topbar{height:78px;padding:0 clamp(22px,4vw,58px);background:rgba(8,11,19,.7);border-bottom:1px solid rgba(190,195,255,.12)}
+.topbar-context{display:flex;flex-direction:column;gap:5px}
+.crumb{font-size:10px;letter-spacing:1px;color:#8490a8}
+.crumb b{color:#f1efff;font-size:12px}
+.topbar-subtitle{font-size:9px;color:#7e8aa2;letter-spacing:.15px}
+.safe-tag{padding:7px 10px;border:1px solid rgba(150,198,176,.16);border-radius:20px;background:rgba(104,167,135,.07);font-size:8px}
+.profile-btn{border-radius:10px;padding:8px 12px;background:rgba(146,127,190,.1);border-color:rgba(190,176,255,.2);font-size:10px}
+.profile-avatar{width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:linear-gradient(145deg,#a99ae8,#6d8cb8);color:#111522;font:700 10px Space Grotesk}
+.page-content{max-width:1360px;padding:clamp(28px,4vw,55px) clamp(20px,4vw,58px) 48px}
+.welcome-hero{border-radius:24px;min-height:390px;padding:clamp(26px,4vw,52px);background:radial-gradient(ellipse at 85% 20%,rgba(137,111,205,.23),transparent 40%),linear-gradient(125deg,rgba(30,37,57,.88),rgba(12,18,30,.8));border-color:rgba(193,190,255,.19)}
+.welcome-text h1{font-size:clamp(52px,5.6vw,78px);line-height:.98;letter-spacing:-.055em}
+.welcome-text p{font-size:14px;line-height:1.85;color:#b6bfd0}
+.hero-image{height:290px;border-radius:18px}
+.section-title{margin:48px 0 18px}
+.section-title h2{font-size:clamp(23px,2.2vw,29px)}
+.module-search{max-width:620px;margin:0 0 20px;background:rgba(20,26,42,.7);border:1px solid rgba(190,195,255,.17);box-shadow:inset 0 1px rgba(255,255,255,.05)}
+.module-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.module-card{border-radius:16px;background:rgba(19,25,39,.7)}
+.module-image{height:155px}
+.module-copy{padding:17px 18px 19px}
+.module-copy h3{font-size:16px}
+.module-copy p{font-size:11px;color:#9faac0}
+.quick-explore{border-radius:18px;background:linear-gradient(115deg,rgba(35,42,64,.72),rgba(14,21,34,.7));border-color:rgba(190,195,255,.17)}
+.workspace-grid{grid-template-columns:minmax(0,1.65fr) minmax(260px,.75fr);gap:18px}
+.ask-panel,.suggest-panel{border-radius:16px;background:rgba(19,25,40,.76);border-color:rgba(190,195,255,.16)}
+.ask-panel textarea{font-size:15px;min-height:150px}
+.response-card{border-radius:17px;background:rgba(17,22,36,.82)}
+.dashboard-stats article,.dashboard-panel,.roadmap-step,.tool-card{border-radius:16px;background:rgba(19,25,40,.72);border-color:rgba(190,195,255,.15)}
+.module-hero{border-bottom-color:rgba(190,195,255,.15)}
+.module-hero-image{border-radius:17px}
+.footer{border-top-color:rgba(190,195,255,.1);color:#748098}
+.mobile-dock{display:none}
+@media(max-width:1050px){.sidebar{width:245px}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page-content{padding:30px 25px}.welcome-hero{padding:30px}.workspace-grid{grid-template-columns:1fr}.suggest-panel{display:grid;grid-template-columns:1fr 1fr;gap:8px}.suggest-panel>.kicker,.suggest-panel h3{grid-column:1/-1}.suggest-panel button{margin:0}}
+@media(max-width:700px){
+.app-shell{padding-bottom:76px}
+.sidebar{display:none}
+.topbar{height:62px;padding:0 16px}
+.topbar-subtitle,.safe-tag{display:none}
+.top-actions{display:flex}
+.profile-btn{font-size:0;padding:6px;border-radius:9px}
+.profile-avatar{width:29px;height:29px}
+.mobile-menu{display:grid;place-items:center}
+.mobile-dock{position:fixed;z-index:15;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:7px;border:1px solid rgba(194,185,255,.2);border-radius:17px;background:rgba(12,16,27,.88);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 12px 40px #0008}
+.mobile-dock button{min-width:0;min-height:51px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:0;border-radius:11px;background:transparent;color:#8f9bb3;font-size:8px}
+.mobile-dock button svg{width:17px;height:17px}
+.mobile-dock button.selected{background:rgba(159,135,226,.17);color:#e5d9ff}
+.page-content{padding:22px 15px 28px}
+.welcome-hero{padding:23px;border-radius:18px;min-height:0}
+.welcome-text h1{font-size:49px;letter-spacing:-2.8px}
+.hero-image{height:180px}
+.section-title{margin:32px 0 14px}
+.module-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.module-image{height:100px}
+.module-copy{padding:11px}
+.module-copy h3{font-size:12px}
+.module-copy p{font-size:9px}
+.quick-explore{padding:19px;border-radius:15px}
+.workspace-grid{grid-template-columns:1fr}
+.suggest-panel{display:block}
+.suggest-panel button{margin-top:8px}
+.footer{padding:14px 16px 22px}
+}

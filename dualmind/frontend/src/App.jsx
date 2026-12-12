@@ -1,6 +1,6 @@
 import {useEffect,useMemo,useState} from "react";
 import {Client,Account,TablesDB,ID,Query,Permission,Role} from "appwrite";
-import {Activity,ArrowLeft,ArrowRight,ArrowUpRight,Atom,BookOpen,BrainCircuit,BriefcaseBusiness,Check,ChevronRight,Code2,Compass,Copy,Flame,Globe2,GraduationCap,HeartPulse,Languages,LogIn,Menu,Mic2,Newspaper,Orbit,Plus,ShieldCheck,Sparkles,Star,Target,WandSparkles,X,Image as ImageIcon,LockKeyhole,LogOut,Bookmark,RefreshCw,Search,Settings,FileText,Upload,ImagePlus,FileDown,Calculator} from "lucide-react";
+import {Activity,ArrowLeft,ArrowRight,ArrowUpRight,Atom,BookOpen,BrainCircuit,BriefcaseBusiness,Check,ChevronRight,Code2,Compass,Copy,Flame,Globe2,GraduationCap,HeartPulse,Languages,LogIn,Menu,Mic2,Newspaper,Orbit,Plus,ShieldCheck,Sparkles,Star,Target,WandSparkles,X,Image as ImageIcon,LockKeyhole,LogOut,Bookmark,RefreshCw,Search,Settings,FileText,UserRound,Palette,SlidersHorizontal,Upload,ImagePlus,FileDown,Calculator} from "lucide-react";
 const API=import.meta.env.VITE_BACKEND_URL||import.meta.env.VITE_API_URL||"http://localhost:8000";
 const APPWRITE_ENDPOINT=import.meta.env.VITE_APPWRITE_ENDPOINT||"https://sgp.cloud.appwrite.io/v1";
 const APPWRITE_PROJECT_ID=import.meta.env.VITE_APPWRITE_PROJECT_ID||"6b1d36790031e0d499b1";

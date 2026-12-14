@@ -98,7 +98,7 @@ function App() {
   const [password, setPassword] = useState("");
 
   const [token, setToken] = useState(
-    () => localStorage.getItem("nexus_token") || ""
+    () => localStorage.getItem("synvora_token") || ""
   );
 
   const [prompt, setPrompt] = useState("");
@@ -181,7 +181,7 @@ function App() {
       }
 
       localStorage.setItem(
-        "nexus_token",
+        "synvora_token",
         data.token
       );
 
@@ -205,7 +205,7 @@ function App() {
   // =========================
 
   function logout() {
-    localStorage.removeItem("nexus_token");
+    localStorage.removeItem("synvora_token");
 
     setToken("");
     setResult("");
@@ -545,7 +545,7 @@ function App() {
         <header className="topbar">
 
           <div className="brand">
-            NEXUS<span>AI</span>
+            SYNVORA
           </div>
 
           <div className="status">
@@ -660,8 +660,8 @@ function App() {
               {authLoading
                 ? "CONNECTING..."
                 : mode === "login"
-                ? "ENTER NEXUS →"
-                : "CREATE NEXUS ACCOUNT →"}
+                ? "OPEN SYNVORA →"
+                : "CREATE SYNVORA ACCOUNT →"}
             </button>
 
           </div>
@@ -682,7 +682,7 @@ function App() {
       <header className="topbar">
 
         <div className="brand">
-          NEXUS<span>AI</span>
+          SYNVORA
         </div>
 
         <div className="top-actions">
@@ -814,7 +814,7 @@ function App() {
                   </h3>
 
                   <p>
-                    NEXUS AI is analyzing
+                    SYNVORA is analyzing
                     your request...
                   </p>
 

@@ -1,170 +1,142 @@
-# 🧠 NEXUS AI
+# SYNVORA
 
-> **AI-powered intelligence workspace for turning questions, ideas, and business problems into structured analysis.**
+> **Think bigger. Make it real.**  
+> An AI-powered intelligence workspace for learning, building, career growth, and discovery.
 
-[![Live](https://img.shields.io/badge/Status-Live-success)](https://nexus-ai-zeta-ten.vercel.app/)
-[![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB)](https://react.dev/)
-[![Backend](https://img.shields.io/badge/Backend-FastAPI-009688)](https://fastapi.tiangolo.com/)
-[![AI](https://img.shields.io/badge/AI-Google%20Gemini-8E75B6)](https://ai.google.dev/)
+<p align="center">
+  <a href="https://synvora-frontend.onrender.com"><img src="https://img.shields.io/badge/LIVE%20APP-Open%20SYNVORA-ffffff?style=for-the-badge&logo=render&logoColor=black" alt="Open SYNVORA"></a>
+  <a href="https://synvora-xa5o.onrender.com"><img src="https://img.shields.io/badge/API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Backend API"></a>
+</p>
 
-## 🌐 Live Demo
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Vite-61DAFB?logo=react&logoColor=black" alt="React and Vite">
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-8E75B6" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Database-Appwrite-FD366E?logo=appwrite&logoColor=white" alt="Appwrite">
+  <img src="https://img.shields.io/badge/Deploy-Render-46E3B7?logo=render&logoColor=black" alt="Render">
+</p>
 
-**Try NEXUS AI:** https://nexus-ai-zeta-ten.vercel.app/
+## 🌐 Live Links
 
----
+| Service | Link |
+|---|---|
+| **SYNVORA — Live application** | https://synvora-frontend.onrender.com |
+| Backend API | https://synvora-xa5o.onrender.com |
+| Source code | https://github.com/Anmol29c/nexus-ai/tree/dualmind-ai |
 
-## 🎯 What is NEXUS AI?
+## ✨ About
 
-NEXUS AI is a full-stack AI application that accepts a question, idea, research prompt, or business scenario and turns it into a structured intelligence report.
+SYNVORA is a full-stack AI workspace designed to turn questions, ideas, and goals into useful, structured outcomes. It brings multiple discovery and productivity spaces together in one responsive interface, with AI-powered assistance and tools for everyday learning and creation.
 
-Instead of returning a plain chatbot response, the application is designed around a clear workflow:
+## 🧭 Explore SYNVORA
 
-```text
-User Prompt
-    ↓
-React Frontend
-    ↓
-FastAPI REST API
-    ↓
-Google Gemini
-    ↓
-Structured Intelligence Report
-```
+- **Study Smarter** — learning support and clear explanations.
+- **Scholarships & Study Abroad** — explore education pathways and opportunities.
+- **Internships & Careers** — career discovery and preparation.
+- **Language Dojo** — language practice and progress tracking.
+- **Space & Science** — explore scientific topics and discoveries.
+- **Astrology Corner** — entertainment-focused astrology content.
+- **Movies & Music** — entertainment discovery.
+- **Health & Movement** — general, age-appropriate wellness information.
+- **AI Project Studio** — turn project ideas into actionable starting points.
 
-## ✨ Key Features
+## 🧰 Workspace Features
 
-- 🤖 Gemini-powered analysis
-- 📋 Structured AI-generated reports
-- ⚡ REST API built with FastAPI
-- 💻 React + Vite frontend
-- 🌐 Separate frontend/backend deployment
-- 🔐 Server-side API-key configuration through environment variables
-- 📱 Responsive dark SaaS interface
-- 🔄 Real-time request/response workflow
+- AI-assisted discovery and structured responses
+- Searchable topic and module directory
+- Recent activity and saved discoveries
+- Follow-up suggestions and one-click copy
+- Guest browsing and account sign-in
+- Learning roadmaps with progress tracking
+- Language XP and streak tracking
+- Responsive layouts and dark/light appearance settings
+- Browser-based utilities: image conversion, text-to-PDF, converters, and text tools
 
-## 🏗️ Architecture
+## 🏗️ Technology
 
 | Layer | Technology |
 |---|---|
-| Frontend | React + Vite + JavaScript + CSS |
-| Backend | Python + FastAPI + Uvicorn + Pydantic |
-| AI | Google Gemini API + `google-genai` |
-| Hosting | Vercel + Render |
-| Source Control | Git + GitHub |
+| Frontend | React, Vite, JavaScript, CSS |
+| Backend | Python, FastAPI, Uvicorn |
+| AI | Google Gemini |
+| Data & Authentication | Appwrite |
+| Hosting | Render |
+| Version Control | Git, GitHub |
 
-## 📂 Project Structure
+## 🗂️ Repository Structure
 
 ```text
-nexus-ai/
-├── backend/
-│   ├── app/
-│   │   └── main.py
-│   └── requirements.txt
-├── frontend/
-│   ├── src/
-│   │   ├── main.jsx
-│   │   └── style.css
-│   ├── index.html
-│   └── package.json
-├── .gitignore
-└── README.md
+dualmind/
+├── frontend/       # React + Vite application
+└── backend/        # FastAPI application
 ```
 
-## 🔌 API
+## 🔐 Configuration
 
-The frontend communicates with the backend through:
+The backend uses environment variables for private configuration. Set the required values in your deployment environment or in a local, untracked environment file.
 
-```http
-POST /api/analyze
-```
-
-The backend receives the prompt, handles the Gemini request server-side, and returns the generated analysis to the frontend.
-
-## 🔒 Security
-
-API credentials are intentionally kept outside the frontend source code and repository.
+Example:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
+FRONTEND_ORIGIN=http://localhost:5173
 ```
 
-The `.env` file is excluded through `.gitignore`. **Never commit real API keys.**
+Keep real credentials private. Never commit API keys, tokens, or secret environment files.
 
-## 🚀 Run Locally
+## 💻 Run Locally
 
-### 1. Clone
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Anmol29c/nexus-ai.git
 cd nexus-ai
+git checkout dualmind-ai
 ```
 
-### 2. Backend
+### 2. Start the backend
 
 ```bash
-cd backend
-python -m pip install -r requirements.txt
+cd dualmind/backend
+python -m venv .venv
 ```
 
-Create `backend/.env` with your Gemini key, then:
+Activate the virtual environment, then install dependencies:
 
 ```bash
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-### 3. Frontend
+Configure the required backend environment variables before starting the server.
+
+### 3. Start the frontend
 
 In a second terminal:
 
 ```bash
-cd frontend
+cd dualmind/frontend
 npm install
 npm run dev
 ```
 
-Open the local Vite URL shown in your terminal.
+Open the local Vite URL printed in your terminal.
 
-## 🧪 Example
+## 🚀 Deployment
 
-**Prompt:**
+The production frontend and backend are deployed as separate Render services and connected through environment-based configuration.
 
-> Analyze the market opportunity for an AI-powered SaaS platform for college students in India.
+- Frontend: https://synvora-frontend.onrender.com
+- Backend: https://synvora-xa5o.onrender.com
 
-**Report structure:**
-
-- Executive Summary
-- Key Insights
-- Detailed Analysis
-- Risks & Problems
-- Recommended Actions
-- Final Verdict
-
-## 🗺️ Roadmap
-
-- [x] Gemini integration
-- [x] AI analysis API
-- [x] React interface
-- [x] FastAPI backend
-- [x] Cloud deployment
-- [ ] Authentication
-- [ ] Persistent report history
-- [ ] PostgreSQL database
-- [ ] RAG and document analysis
-- [ ] Vector search
-- [ ] AI agents and tool use
-- [ ] Analytics and observability
-
-## 💡 Engineering Takeaways
-
-Building NEXUS AI helped me work across the full request lifecycle: frontend UX, REST API design, environment-based secrets, AI API integration, deployment, and production debugging.
-
-## 👨‍💻 Author
+## 👨‍💻 Creator
 
 **Anmol Chaturvedi**  
-B.Tech CSE (AI/ML) • AI/ML Developer • Full-Stack Builder
+B.Tech Computer Science & Engineering
 
-[GitHub](https://github.com/Anmol29c) • [LinkedIn](https://www.linkedin.com/in/anmol-chaturvedi-a911b5413/)
+- GitHub: https://github.com/Anmol29c
+- LinkedIn: https://www.linkedin.com/in/anmol-chaturvedi-a911b5413/
 
 ---
 
-⭐ If you find the project interesting, consider starring the repository.
+<p align="center"><strong>SYNVORA — Think bigger. Make it real.</strong></p>

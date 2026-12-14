@@ -21,7 +21,7 @@ load_dotenv()
 
 
 app = FastAPI(
-    title="NEXUS AI",
+    title="SYNVORA",
     version="2.0.0",
 )
 
@@ -33,8 +33,8 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://nexus-ai-zeta-ten.vercel.app",
-        "https://nexus-c7ddr8pzs-anmol-chaturvedi-s-projects1.vercel.app",
+        "https://synvora-frontend.onrender.com",
+        "https://synvora-frontend.onrender.com",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
     ],
@@ -70,7 +70,7 @@ class SaveReportRequest(BaseModel):
 def root():
     return {
         "status": "online",
-        "service": "NEXUS AI",
+        "service": "SYNVORA",
         "version": "2.0.0",
     }
 
@@ -79,7 +79,7 @@ def root():
 def health():
     return {
         "status": "healthy",
-        "service": "NEXUS AI",
+        "service": "SYNVORA",
         "version": "2.0.0",
     }
 
@@ -202,7 +202,7 @@ def analyze(data: AnalyzeRequest):
         response = client.models.generate_content(
             model="gemini-2.5-flash",
             contents=f"""
-You are NEXUS AI, an advanced AI intelligence engine.
+You are SYNVORA, an advanced AI intelligence engine.
 
 Analyze this request:
 

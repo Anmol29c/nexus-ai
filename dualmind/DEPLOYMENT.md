@@ -1,38 +1,39 @@
-# DualMind AI deployment
+# SYNVORA deployment
 
-Deploy from the `dualmind-ai` branch. Keep the repository's `main` branch unchanged.
+SYNVORA is deployed as two Render services from the `dualmind-ai` branch.
 
-## 1. Deploy the backend on Render
+## Live services
 
-1. In Render, create a new **Blueprint** and connect `Anmol29c/nexus-ai`.
-2. Select branch `dualmind-ai`. Render should detect the root `render.yaml`.
-3. When prompted, enter `GEMINI_API_KEY` privately in Render. Never commit it or paste it into chat.
-4. Set `FRONTEND_ORIGIN` to the Vercel frontend origin after deploying the frontend (for the first deploy, use the Vercel project domain once it exists).
-5. Deploy. The backend health endpoint is `https://YOUR-RENDER-SERVICE.onrender.com/health`.
+- Frontend: https://synvora-frontend.onrender.com
+- Backend: https://synvora-xa5o.onrender.com
+- Backend health check: https://synvora-xa5o.onrender.com/health
 
-The free Render service may sleep when idle and take time to wake up.
+## Render configuration
 
-## 2. Deploy the frontend on Vercel
+### Frontend
+- Root directory: `dualmind/frontend`
+- Build command: `npm install && npm run build`
+- Publish directory: `dualmind/frontend/dist`
+- Branch: `dualmind-ai`
 
-1. Import `Anmol29c/nexus-ai` into Vercel and select branch `dualmind-ai`.
-2. Set **Root Directory** to `dualmind/frontend`.
-3. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
-4. Add environment variable `VITE_API_URL` with the backend base URL, e.g. `https://YOUR-RENDER-SERVICE.onrender.com`.
-5. Deploy and copy the Vercel production origin (for example, `https://your-project.vercel.app`).
+### Backend
+- Root directory: `dualmind/backend`
+- Build command: `pip install -r requirements.txt`
+- Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+- Branch: `dualmind-ai`
 
-## 3. Finish the backend CORS setting
+## Environment
 
-In Render → your service → Environment, set `FRONTEND_ORIGIN` to the exact Vercel origin, with no trailing slash, then save and redeploy.
+Configure private values in the Render dashboard, not in Git:
 
-## 4. Smoke test
+- Backend: `GEMINI_API_KEY`, `FRONTEND_ORIGIN`
+- Frontend: `VITE_API_URL` (if required by the deployed frontend configuration)
 
-- Open the Render `/health` URL; it should return a healthy status.
-- Open the Vercel app, submit a non-sensitive test prompt, and confirm the role-based analysis appears.
-- If the frontend cannot reach the backend, check `VITE_API_URL` and `FRONTEND_ORIGIN`.
+Set `FRONTEND_ORIGIN` to `https://synvora-frontend.onrender.com`.
 
-## Security and model transparency
+## Deployment notes
 
-- The Gemini API key belongs only in Render's secret environment variables. Never expose it in frontend code or Git.
-- Do not submit passwords, private documents, or sensitive personal information to test prompts.
-- The Researcher, Critic, Builder, and Synthesizer are distinct prompt roles run through the configured Gemini model. They are not independent AI providers.
-- Free-tier availability, quotas, model names, and data-use terms can change; check Google's current AI Studio terms before using real data.
+- Both services currently deploy from the `dualmind-ai` branch.
+- Keep this branch available while the Render services use it.
+- Render free services may spin down after inactivity and need time to wake.
+- Never commit API keys, tokens, or other secrets.

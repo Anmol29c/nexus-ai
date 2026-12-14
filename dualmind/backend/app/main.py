@@ -33,7 +33,14 @@ category_feeds = [
 ]
 @app.get("/health")
 def health():
- return {"status":"ok","service":"synvora-api","features":["ai","live-rss-news","related-open-licensed-visuals"]}
+ return {
+  "status": "ok",
+  "service": "synvora-api",
+  "version": app.version,
+  "ai_configured": bool(os.getenv("GEMINI_API_KEY")),
+  "model": os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+  "features": ["ai", "live-rss-news", "related-open-licensed-visuals"],
+ }
 @app.post("/api/run")
 def run_role(request: RunRequest):
  key=os.getenv("GEMINI_API_KEY")

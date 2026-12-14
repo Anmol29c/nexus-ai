@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a reproducible problem in NEXUS AI
+about: Report a reproducible problem in SYNVORA
 title: "[Bug] "
 labels: bug
 ---

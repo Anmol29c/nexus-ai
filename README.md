@@ -22,7 +22,7 @@
 |---|---|
 | **SYNVORA — Live application** | https://synvora-frontend.onrender.com |
 | Backend API | https://synvora-xa5o.onrender.com |
-| Source code | https://github.com/Anmol29c/nexus-ai/tree/dualmind-ai |
+| Source code | https://github.com/Anmol29c/nexus-ai |
 
 ## ✨ About
 
@@ -91,7 +91,6 @@ Keep real credentials private. Never commit API keys, tokens, or secret environm
 ```bash
 git clone https://github.com/Anmol29c/nexus-ai.git
 cd nexus-ai
-git checkout dualmind-ai
 ```
 
 ### 2. Start the backend

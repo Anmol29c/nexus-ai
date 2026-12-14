@@ -139,3 +139,12 @@ B.Tech Computer Science & Engineering
 ---
 
 <p align="center"><strong>SYNVORA — Think bigger. Make it real.</strong></p>
+
+
+## Backend health check
+
+The FastAPI service exposes `GET /health` for deployment monitoring. It reports
+the service version, configured model name, enabled feature groups, and whether
+an AI key is configured. It never returns the key itself. A healthy response
+does not guarantee that an external AI provider is reachable; use a real
+`POST /api/run` request for an end-to-end provider check.
